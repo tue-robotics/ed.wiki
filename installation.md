@@ -1,12 +1,10 @@
-# Installation
-
-## Requirements
+# Requirements
 
 * Ubuntu (12.04 or newer)
 * ROS (Hydro or newer)
 * TF-graph: transforms must be available from the robots' odometry frame to the sensor frames
 
-## Installation
+# Installation
 
 We assume you have successfully installed ROS and set-up a Catkin workspace. Check out the following packages in your workspace:
 
