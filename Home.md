@@ -1,2 +1,2 @@
-* [Installation](installation.md)
-* [Quick Start](quick_start.md)
+* [Installation](installation)
+* [Quick Start](quick_start)
